@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "volterzmc.aternos.me",
-    "port": 51955,
+    "ip": "VoidSMPs-1.aternos.me",
+    "port": 40588,
     "version": "",
     "try-creative": false
   },
