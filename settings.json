@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "VoidSMPs-1.aternos.me",
-    "port": 40588,
+    "ip": "glaciermc-eco.aternos.me",
+    "port": 20066,
     "version": "",
     "try-creative": false
   },
